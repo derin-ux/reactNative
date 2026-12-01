@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme" : "my-reactNativeApp",
     "name": "my-reactNativeApp",
     "slug": "my-reactNativeApp",
     "version": "1.0.0",
@@ -19,6 +20,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ]
   }
 }
